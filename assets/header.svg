@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 148" width="960" height="148">
+<rect width="960" height="148" rx="14" fill="#192f39"/>
+<g fill="#eff5ed" font-family="DejaVu Sans, sans-serif"><text x="36" y="68" font-size="40" font-weight="bold">Pandigunta Rakesh</text><text x="38" y="111" font-size="24" fill="#b3dcca">AI &amp; backend development</text></g>
+<path d="M647 75H725L786 30H900M725 75L786 118H900M725 75H900" stroke="#85aeaa" fill="none" stroke-width="3"/>
+<g fill="#bddfce"><circle cx="647" cy="75" r="9"/><circle cx="725" cy="75" r="13"/><circle cx="900" cy="30" r="9"/><circle cx="900" cy="75" r="9"/><circle cx="900" cy="118" r="9"/></g></svg>
